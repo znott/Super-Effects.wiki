@@ -11,6 +11,8 @@ Sample figure output for effect-size resampling on SRT task:
 
 The results show the d and p-values from 1000 samples at each N.
 
+![Example results of resampling analysis for SRT task](https://github.com/znott/Super-Effects/blob/master/SRT_Example_results_for_resampling_analysis.png)
+
 ***
 
 Statistical Models used to analyse effects in each task:
