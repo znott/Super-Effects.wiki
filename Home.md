@@ -1,6 +1,8 @@
 Welcome to the Super-Effects wiki!
 
-Sample output for effect-size resampling on SRT task:
+See the README file.
+
+Sample figure output for effect-size resampling on SRT task:
 
 - x-axis = Cohen’s d (left panel), or p-value (right panel)
 - y-axis = N subjects. 
